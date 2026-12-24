@@ -14,7 +14,7 @@
 
 ## 💫 About Me
 
-Data Science and Machine Learning enthusiast with hands-on experience in data preprocessing, feature engineering and exploratory data analysis. Skilled in Python, SQL, Power BI and Tableau, with experience turning 30K+ records into ML-ready pipelines. Passionate about solving real-world problems with data and AI, from app market analytics to driver safety.
+Data Science and Machine Learning enthusiast with hands-on experience in data preprocessing, feature engineering and exploratory data analysis. Skilled in Python, SQL, Power BI and Tableau, with experience turning 30K+ records into ML-ready pipelines. Passionate about solving real-world problems with data and AI, from app analytics to driver safety.
 
 ```python
 class Nitish:
@@ -34,7 +34,9 @@ class Nitish:
 <details open>
 <summary><b>📱 Profitable App Profile Analysis</b> (Jan 2026)</summary>
 
-- Analyzed 5,000+ mobile app records to identify profitable categories and market trends using Python and SQL.
+🔗 [Code](https://github.com/nitish1107/profitable-app-profile-analysis) · 🚀 [Live demo](https://profitable-app-profile-analysis.vercel.app)
+
+- Analyzed 5,000+ synthetic mobile app records to explore category and revenue patterns using Python and SQL.
 - Created 10+ analytical visualizations uncovering user engagement and revenue patterns across app segments.
 - Optimized SQL queries, reducing data processing time by 30%.
 
@@ -43,8 +45,10 @@ class Nitish:
 <details open>
 <summary><b>🚗 Drowsiness Detection for Drivers</b> (Jul 2025)</summary>
 
-- Built a real-time driver drowsiness detection system using computer vision and machine learning.
-- Analyzes facial features such as eye closure and head movement through live video to detect fatigue and trigger timely alerts, aiming to improve road safety.
+🔗 [Code](https://github.com/nitish1107/drowsiness-detection-system) · 🚀 [Live demo](https://drowsiness-detection-system-chi.vercel.app/)
+
+- Built a real-time driver drowsiness detection system using computer vision (MediaPipe Face Mesh).
+- Tracks eye closure through live video using the Eye Aspect Ratio and triggers an audio alert, aiming to improve road safety.
 
 </details>
 
