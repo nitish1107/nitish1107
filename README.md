@@ -75,16 +75,12 @@ class Nitish:
 
 <div align="center">
 
-![Stats](https://github-readme-stats.shion.dev/api?username=nitish1107&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true&show_icons=true)
+![Stats](https://github-profile-summary-cards.vercel.app/api/cards/stats?username=nitish1107&theme=tokyonight)
 ![Streak](https://streak-stats.demolab.com/?user=nitish1107&theme=tokyonight&hide_border=true)
 
-![Top languages](https://github-readme-stats.shion.dev/api/top-langs/?username=nitish1107&theme=tokyonight&hide_border=true&layout=compact)
+![Top languages](https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=nitish1107&theme=tokyonight)
 
-![Activity graph](https://github-readme-activity-graph.vercel.app/graph?username=nitish1107&theme=tokyo-night&hide_border=true&area=true)
-
-### 🔝 Top Contributed Repo
-
-![Top contributed](https://github-contributor-stats.vercel.app/api?username=nitish1107&limit=5&theme=tokyonight&combine_all_yearly_contributions=true)
+![Activity graph](https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=nitish1107&theme=tokyonight)
 
 ### 🐍 Contribution Snake
 
